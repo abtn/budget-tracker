@@ -20,7 +20,7 @@ A robust, Object-Oriented command-line application to track personal finances. I
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/budget-tracker.git
+   git clone https://github.com/abtn/budget-tracker.git
    ```
 2. Navigate to the folder:
    ```bash
